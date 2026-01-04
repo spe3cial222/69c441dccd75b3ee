@@ -1,0 +1,104 @@
+[Script Info]
+Title: English (US)
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0020,0
+Style: Title,Arial,20,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0020,0030,0050,0
+Style: Next Title,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0020,0040,0120,0
+Style: RightSign,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0300,0020,0080,0
+Style: LeftSign,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0120,0400,0040,0
+Style: EpNum,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0430,0020,0260,0
+Style: LowerLeft,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0020,0400,0020,0
+Style: LowerRight,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0400,0020,0020,0
+Style: DefaultRaise,Arial,20,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0060,0
+Style: DefaultLower,Arial,20,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0010,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:05.73,0:00:07.48,Default,,0000,0000,0000,,{\an3}MS. KINOSHITA
+Dialogue: 0,0:00:07.48,0:00:15.11,Default,,0000,0000,0000,,{\an6}BAMBOO SHOOT
+Dialogue: 0,0:00:20.66,0:00:21.87,Default,,0000,0000,0000,,{\an8}WHAT?
+Dialogue: 0,0:00:23.37,0:00:24.87,Default,,0000,0000,0000,,{\an8}I WANNA GO HOME
+Dialogue: 0,0:00:24.87,0:00:26.38,Default,,0000,0000,0000,,{\an8}DON'T GIMME THAT
+Dialogue: 0,0:00:26.38,0:00:35.14,Default,,0000,0000,0000,,{\an8}SMILE SMILE SMILE
+Dialogue: 0,0:00:32.92,0:00:35.14,DefaultRaise,,0000,0000,0000,,WHEN WOMEN COMMUNICATE JUST THROUGH GAZES
+Dialogue: 0,0:00:38.68,0:00:40.10,Default,,0000,0000,0000,,{\an9}I HEARD
+Dialogue: 0,0:01:03.58,0:01:05.96,Default,,0000,0000,0000,,{\an8}THAT'S THE BEST I CAN DO
+Dialogue: 0,0:03:24.47,0:03:27.97,Default,,0000,0000,0000,,{\an8}I Wanna Have an Offline Meeting
+Dialogue: 0,0:03:35.65,0:03:42.07,Default,,0000,0000,0000,,{\an7}I was out drinking,\Nbut I'm done now!\NI'll log in when I get home!
+Dialogue: 0,0:03:37.86,0:03:42.07,Default,,0000,0000,0000,,{\an3}Ruri will be home soon too\NLet's play once we're logged in
+Dialogue: 0,0:04:04.84,0:04:07.56,Default,,0000,0000,0000,,{\an8}CLUELESS
+Dialogue: 0,0:04:24.53,0:04:28.53,Default,,0000,0000,0000,,{\an8}QUESTIONING HERSELF FOR FEELING\NGIDDIER OVER THIS THAN THE GROUP DATE...
+Dialogue: 0,0:04:30.70,0:04:32.79,Default,,0000,0000,0000,,{\an8}STOPS THINKING ABOUT IT
+Dialogue: 0,0:04:38.42,0:04:40.05,Default,,0000,0000,0000,,{\an9}SYSTEM:\NAKANE IS ONLINE
+Dialogue: 0,0:05:02.57,0:05:06.07,Default,,0000,0000,0000,,{\an8}Rurihime > No other guild members\Nare here today, huh...
+Dialogue: 0,0:05:04.61,0:05:06.07,Default,,0000,0000,0000,,{\an6}THERE IS
+Dialogue: 0,0:05:06.32,0:05:07.57,Default,,0000,0000,0000,,{\an1}Rurihime > I miss everyone\NAkanecchi didn’t come, either...
+Dialogue: 0,0:05:07.57,0:05:09.33,Default,,0000,0000,0000,,{\an1}Rurihime > I miss everyone\NAkanecchi didn’t come, either...\N\NYamada > Well, it's a weekday
+Dialogue: 0,0:05:09.33,0:05:10.70,Default,,0000,0000,0000,,{\an1}Rurihime > I miss everyone\NAkanecchi didn’t come, either...\N\NYamada > Well, it's a weekday\N\NRurihime > But she just said she'd be here
+Dialogue: 0,0:05:18.92,0:05:23.63,Default,,0000,0000,0000,,{\an8}Doesn't this remind you of when we first started this guild
+Dialogue: 0,0:06:04.46,0:06:09.68,DefaultLower,,0000,0000,0000,,TOO AWKWARD TO JOIN IN
+Dialogue: 0,0:06:25.65,0:06:25.94,Default,,0000,0000,0000,,{\an1}Rurihime > It's Akanecchi\NI totally missed your login alert\NSorry, Akenecchi
+Dialogue: 0,0:06:25.94,0:06:27.40,Default,,0000,0000,0000,,{\an1}Rurihime > It's Akanecchi\NI totally missed your login alert\NSorry, Akenecchi\N\NAkane > Hello...!\NUm, I'm not interrupting, am I?
+Dialogue: 0,0:06:30.41,0:06:33.91,Default,,0000,0000,0000,,{\an8}SMILE SMILE SMILE
+Dialogue: 0,0:06:42.92,0:06:46.51,Default,,0000,0000,0000,,{\an9}SYSTEM:\NYAMADA IS OFFLINE.
+Dialogue: 0,0:07:37.35,0:07:40.23,Default,,0000,0000,0000,,{\an8}Good work today!\NTalk to you later
+Dialogue: 0,0:07:39.10,0:07:40.23,Default,,0000,0000,0000,,{\an4}LOVE YOU
+Dialogue: 0,0:07:48.36,0:07:56.41,Default,,0000,0000,0000,,{\an8}Right, talk later
+Dialogue: 0,0:09:03.02,0:09:04.31,Default,,0000,0000,0000,,{\an8}YAMADA PRO GAMER
+Dialogue: 0,0:09:19.07,0:09:20.83,Default,,0000,0000,0000,,{\an8}THAT'S THE BEST\NI CAN DO
+Dialogue: 0,0:11:20.24,0:11:22.99,Default,,0000,0000,0000,,{\an8}Akanecchi, hello\NAre you free now??
+Dialogue: 0,0:11:29.62,0:11:35.25,Default,,0000,0000,0000,,{\an9}Hi, Rurihime!\NWhat's up?
+Dialogue: 0,0:11:31.75,0:11:35.25,Default,,0000,0000,0000,,{\an6}Akanecchi\NHey, listen!\NDid you see the FOS news?
+Dialogue: 0,0:11:40.76,0:11:41.72,Default,,0000,0000,0000,,{\an9}I haven't logged in today,\Nso no, I haven't.
+Dialogue: 0,0:11:41.72,0:11:45.97,Default,,0000,0000,0000,,{\an4}It said they're opening a FOS\Ncollaboration café next month!\NWant to check it out with me??
+Dialogue: 0,0:11:45.97,0:11:52.73,Default,,0000,0000,0000,,{\an4}Oh, and listen!\NI just ran into Yamada\N IRL unexpectedly,\Nso I asked him to go too!\NI'm also going to ask\N the other guild members
+Dialogue: 0,0:12:12.79,0:12:14.50,Default,,0000,0000,0000,,Ruri wants to have an offline meeting with you, Akanecchi\NIs that too much to ask??
+Dialogue: 0,0:12:14.50,0:12:16.79,Default,,0000,0000,0000,,Ruri wants to have an offline meeting with you Akanecchi\NIs that too much to ask??\N\N Please
+Dialogue: 0,0:12:25.72,0:12:28.81,Default,,0000,0000,0000,,{\an7}Please
+Dialogue: 0,0:12:25.97,0:12:28.81,Default,,0000,0000,0000,,{\an6}OK, let's go
+Dialogue: 0,0:12:51.29,0:12:55.79,Default,,0000,0000,0000,,{\an8}Morning, Akanecchi! Today's the big day!\NRuri didn't get much sleep last night,\Nshe was so excited!!\NCan't wait to meet you, Akanecchi
+Dialogue: 0,0:13:24.82,0:13:28.95,Default,,0000,0000,0000,,{\an9}An offline meeting\Nfor your online game?
+Dialogue: 0,0:13:26.57,0:13:28.95,Default,,0000,0000,0000,,{\an6}Is that safe? You've never\Nmet them before, right?
+Dialogue: 0,0:13:31.45,0:13:35.21,Default,,0000,0000,0000,,{\an8}It's fine! They're all great people!\NYamada will be there too!
+Dialogue: 0,0:13:35.71,0:13:37.96,Default,,0000,0000,0000,,{\an6}Oh, so you'll be with Yamada?\NThen no worries.
+Dialogue: 0,0:13:37.96,0:13:39.21,Default,,0000,0000,0000,,{\an6}Oh, so you'll be with Yamada?\NThen no worries.\N\N Have a good time
+Dialogue: 0,0:13:48.72,0:13:56.35,Default,,0000,0000,0000,,{\an8}MURATA BLDG.
+Dialogue: 0,0:14:08.86,0:14:10.87,Default,,0000,0000,0000,,{\an8}SOBA
+Dialogue: 0,0:14:27.80,0:14:30.05,Default,,0000,0000,0000,,{\an4\pos(102,148)}STOP.
+Dialogue: 0,0:14:33.81,0:14:35.81,Default,,0000,0000,0000,,{\an9}I WAS IN A HURRY...
+Dialogue: 0,0:14:38.81,0:14:40.56,Default,,0000,0000,0000,,{\an7}THANK YOU...
+Dialogue: 0,0:15:15.51,0:15:16.27,Default,,0000,0000,0000,,{\an8}ALL THESE COMPLIMENTS
+Dialogue: 0,0:15:16.27,0:15:20.52,Default,,0000,0000,0000,,{\an8}ALL THESE COMPLIMENTS\NTOO FRIENDLY TO BE TRUE...
+Dialogue: 0,0:17:26.35,0:17:29.06,Default,,0000,0000,0000,,{\an7}STARE
+Dialogue: 0,0:17:32.07,0:17:37.32,Default,,0000,0000,0000,,{\an8}CUTE
+Dialogue: 0,0:20:09.02,0:20:10.27,Default,,0000,0000,0000,,{\an8}IZAKAYA BOTTA
+Dialogue: 0,0:20:30.16,0:20:32.04,Default,,0000,0000,0000,,{\an8}THE UNCONSCIOUS ARE HEAVY
+Dialogue: 0,0:20:45.55,0:20:48.06,Default,,0000,0000,0000,,{\an9}We're gonna start practice\NAre you offline, Yamada?
+Dialogue: 0,0:20:45.72,0:20:46.97,Default,,0000,0000,0000,,{\an6}It's after 9:00
+Dialogue: 0,0:20:46.97,0:20:48.06,Default,,0000,0000,0000,,{\an6}It's after 9:00\N\NSomeone call Yamada
+Dialogue: 0,0:20:51.06,0:20:54.06,Default,,0000,0000,0000,,{\an8}YAMADA IS A MEMBER\NOF A PROFESSIONAL FPS TEAM
+Dialogue: 0,0:21:09.87,0:21:13.58,Default,,0000,0000,0000,,{\an9\pos(592,52)}TANIYAN
+Dialogue: 0,0:21:09.91,0:21:13.58,Default,,0000,0000,0000,,{\an5\pos(388,280)}KIM
+Dialogue: 0,0:21:09.99,0:21:13.58,Default,,0000,0000,0000,,{\an8\pos(226,50)}JET BLACK AQUA
+Dialogue: 0,0:21:10.08,0:21:13.58,Default,,0000,0000,0000,,{\an1\pos(57,296)}GOBOU
+Dialogue: 0,0:21:23.59,0:21:25.59,Default,,0000,0000,0000,,{\an1}CLEARLY SHOCKED\NPRO GAMERS
+Dialogue: 0,0:21:31.64,0:21:33.73,Default,,0000,0000,0000,,{\an7}WHAT ARE YOU TALKING ABOUT?
+Dialogue: 0,0:22:43.30,0:22:45.42,Default,,0000,0000,0000,,{\an8}A WOMAN'S HEART\NIMPOSSIBLE
+
+
+ 
